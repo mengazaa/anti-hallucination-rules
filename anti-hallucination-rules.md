@@ -1,4 +1,10 @@
-## Anti-Hallucination Rules (7 Rules for AI Coding Agents)
+# Anti-Hallucination Rules (7 Rules for AI Coding Agents)
+
+> **How to use this file:**
+> Give this file to your AI agent (Claude Code, Cursor, ChatGPT, etc.) and tell it:
+> *"Add these 7 rules to my AI config file (e.g. ~/.claude/CLAUDE.md, .cursorrules, AGENTS.md). Keep my existing rules and append these. Do not duplicate."*
+
+---
 
 1. **Say "I don't know" — and mean it**
    ถ้า confidence < 80% ให้บอก "ไม่แน่ใจ" + เหตุผล
@@ -30,3 +36,7 @@
 7. **Time-check time-sensitive claims**
    คำว่า "ล่าสุด/ปัจจุบัน/ตอนนี้" → ต้อง check date ปัจจุบัน
    Training cutoff = สิงหาคม 2025 — อะไรหลังจากนั้นต้อง verify
+
+---
+
+License: MIT — use freely, no attribution required.
